@@ -12,6 +12,8 @@ the output directory named by the MAKEFUN_OUTPUT_DIR environment
 variable (falling back to /output), and prints it to stdout so a
 human running it locally can see the result immediately.
 Version 1 promotes the pajamas to a uniform approved by the cat.
+The joke lands on the paperwork: a 9:04 promotion, an HR cat,
+and a dress code settled before the first meeting even starts.
 """
 
 import os
@@ -28,6 +30,7 @@ def validate(text: str) -> str:
     A valid entry is exactly one line (no newline characters)
     whose length is between 1 and 200 characters inclusive.
     Anything else raises ValueError with a short explanation.
+    The 200-character cap keeps the excuse to one breath.
     """
     if not isinstance(text, str):
         raise ValueError("entry must be a string")
