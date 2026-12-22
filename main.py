@@ -11,7 +11,7 @@ single line of a sensible length, writes it to entry.txt inside
 the output directory named by the MAKEFUN_OUTPUT_DIR environment
 variable (falling back to /output), and prints it to stdout so a
 human running it locally can see the result immediately.
-Version 3 closes deals up top while pajamas negotiate below.
+Version 4 keeps the delivery driver's three-shift salute streak.
 """
 
 import os
@@ -19,7 +19,7 @@ import sys
 from pathlib import Path
 
 
-LINE = "From the waist up I closed two deals; below the desk, the pajamas were still negotiating with yesterday."
+LINE = "The delivery driver has seen me at 9, 2, and 7 and now salutes, so changing would break a three-shift streak he started."
 
 
 def validate(text: str) -> str:
